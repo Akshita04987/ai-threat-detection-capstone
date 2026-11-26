@@ -3,13 +3,6 @@
 Design report for an AI-based Threat Detection and Prevention System (TDPS) for a **mid-sized enterprise** (about 1,000 to 3,000 employees, hybrid on-premises and cloud, small SOC).
 Course: *Machine Learning Techniques for Cyber Security*.
 
-**Author:** [Your name] | [Roll number] | [Course / Section]
-
-## Full report
-
-- [Capstone report (PDF)](report/Capstone_AI_Threat_Detection_Prevention_System.pdf)
-- [Editable version (DOCX)](report/Capstone_AI_Threat_Detection_Prevention_System.docx)
-
 ## Summary
 
 | Capstone requirement | Where it is covered in the report |
